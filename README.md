@@ -2,9 +2,9 @@
 
 [Illustrated guide / 個別解説](https://note.com/happy_duck780/n/nda7ed302d544)
 
-[![Download Japanese Local Narration ComfyUI workflow ZIP / ナレーションのZIPをダウンロード](docs/assets/local-narration-download-banner.png)](https://github.com/FURUYAN1234/ComfyUI-Local-Narration-Japanese/releases/download/v1.2.6/LocalNarration_v1.2.6.zip)
+[![Download Japanese Local Narration ComfyUI workflow ZIP / ナレーションのZIPをダウンロード](docs/assets/local-narration-download-banner.png)](https://github.com/FURUYAN1234/ComfyUI-Local-Narration-Japanese/archive/refs/heads/main.zip)
 
-**Workflow package / ワークフロー配布ZIP:** Download and extract this package, then follow the installation instructions and model requirements in this README. / この配布ZIPをダウンロードして展開し、このREADMEの導入手順と必要なモデル・環境を確認してください。
+**Workflow package / ワークフロー配布ZIP:** Extract `ComfyUI-Local-Narration-Japanese-main.zip` and open `ComfyUI-Local-Narration-Japanese-main/`, then follow the installation instructions and model requirements in this README. / `ComfyUI-Local-Narration-Japanese-main.zip` を展開して `ComfyUI-Local-Narration-Japanese-main/` を開き、このREADMEの導入手順と必要なモデル・環境を確認してください。
 
 
 **Source code is public and software use is free. Personal, business, internal and commissioned use, and free integration/provision require no application, prior contact or permission from FURU. Third-party and API terms remain separate. / ソースコード公開・利用無料。個人利用、業務、社内利用、受託制作、無料の組み込み・無料提供には、申請・事前連絡・FURUの許可は不要です。第三者とAPIの条件は別です。**
@@ -51,7 +51,7 @@ The first node is where you consult AI or adopt manual script and voice settings
 
 ## Download / 入手
 
-Download the ZIP from [Releases](https://github.com/FURUYAN1234/ComfyUI-Local-Narration-Japanese/releases/latest). / リリースからZIPを入手してください。
+[Download the repository ZIP / リポジトリのZIPを取得](https://github.com/FURUYAN1234/ComfyUI-Local-Narration-Japanese/archive/refs/heads/main.zip).
 The ZIP includes the workflow, custom node and setup scripts; models are downloaded separately. / ZIPにはワークフロー・カスタムノード・セットアップ処理を同梱し、モデルは別途取得します。
 
 ## Requirements / 必要な環境
